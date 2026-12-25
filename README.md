@@ -24,6 +24,7 @@ OXXO/SPEI/card settlements). This profile is what I built for those three pains:
 | 4 | [Collections aging SQL](https://github.com/MVillarreal98/fde-portfolio/tree/main/projects/collections-aging-sql) | DuckDB SQL | Age of every open invoice counted from its due date, collections stages that only escalate, FIFO cash application and duplicate-payment candidates. |
 | 5 | [Aire de Monterrey — BigQuery](https://github.com/MVillarreal98/aire-monterrey-bigquery) | Python · SQL · BigQuery · Looker Studio | ~1.5M hourly air-quality readings (SIMA network, 2015–2024): ingestion from SINAICA, partitioned & clustered BigQuery, queries and a live dashboard. [Dashboard](https://datastudio.google.com/reporting/fe47cccc-d1c9-4392-97d0-605069f4096c). |
 | 6 | [iPhone vs Galaxy — Monterrey](https://github.com/MVillarreal98/iphone-vs-galaxy-monterrey) | SQLite · Python stdlib · Folium | Where iPhone is searched more than Galaxy, locality by locality, joining Google Trends + INEGI 2020 Census + StatCounter, with SQL quality checks. [Published map](https://mvillarreal98.github.io/iphone-vs-galaxy-monterrey/). |
+| 7 | [Chargeback & settlement automation](https://github.com/MVillarreal98/fde-portfolio/tree/main/projects/chargeback-settlement-design) (design case) | PostgreSQL · spec | A design, not a working system: the spec and data model for a daily run that blocks chargebacks before it releases matching settlements. 22 tests check the schema's guarantees; there is no application code. |
 
 ## The honest part, said once
 
